@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+   <title>Clima do piauí</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clima do Piauí - Dados e Imagens</title>
+  <style>
+    
+    #bandeira{
+         top: 10px;
+         right: 5px;
+          width: 10px; 
+          height: auto;
+          background-repeat: no-repeat;
+          background-size: contain;
+           background-position: center;
+            z-index: 1000
+             
+    
+
+    }
+
+    :root {
+      --verde-piaui: #3e9a00;
+      --amarelo-piaui: #fdd835;
+      --azul-piaui: #1e88e5;
+      --branco: #fff;
+      --cinza-claro: #f0f0f0;
+      --cinza-escuro: #333;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--cinza-claro);
+      color: var(--cinza-escuro);
+    }
+
+    header {
+      background: var(--verde-piaui);
+      color: var(--branco);
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    header .estrela {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 2.5rem;
+      color: var(--amarelo-piaui);
+      user-select: none;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 8px;
+      font-weight: 500;
+    }
+
+    nav {
+      background: var(--amarelo-piaui);
+      text-align: center;
+      padding: 12px 0;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: #222;
+      text-decoration: none;
+      font-weight: 700;
+      margin: 0 18px;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--verde-piaui);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 15px;
+    }
+
+    section {
+      background: var(--branco);
+      border-left: 6px solid var(--verde-piaui);
+      margin-bottom: 40px;
+      padding: 25px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      color: var(--azul-piaui);
+      margin-top: 0;
+      font-size: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section h2 span {
+      font-size: 1.8rem;
+    }
+
+    .img-container {
+      margin: 25px 0 0 0;
+      text-align: center;
+    }
+
+    .img-container img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .img-container img:hover {
+      transform: scale(1.05);
+    }
+
+    .img-caption {
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 6px;
+      font-style: italic;
+    }
+
+    .dados-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 18px;
+      margin-top: 15px;
+    }
+
+    .dado {
+      background: var(--cinza-claro);
+      padding: 15px 12px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: inset 0 0 10px #d1d1d1;
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: var(--verde-piaui);
+      user-select: none;
+    }
+
+    .dado label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 6px;
+      color: #555;
+    }
+
+    footer {
+      background: var(--verde-piaui);
+      color: var(--branco);
+      text-align: center;
+      padding: 20px 15px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      font-size: 1rem;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      nav a {
+        margin: 0 10px;
+        font-size: 1rem;
+      }
+
+      section h2 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="estrela">🇧🇷</div>
+    <div id="bandeira"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Bandeira_do_Piau%C3%AD.svg/1200px-Bandeira_do_Piau%C3%AD.svg.png" alt="" width="100"></div>
+    <h1>Clima do Piauí</h1>
+    <p>Temperaturas e características climáticas do estado verde e amarelo do Nordeste</p>
+  </header>
+
+  <nav>
+    <a href="#clima-atual">Clima Atual</a>
+    <a href="#temperaturas">Temperaturas</a>
+    <a href="#curiosidades">Curiosidades</a>
+  </nav>
+
+  <main>
+    <section id="clima-atual">
+      <h2><span>🌡️</span> Clima Atual - Teresina </h2>
+      <div class="dados-grid">
+        <div class="dado">
+          <label>Temperatura</label>
+          <span id="temp">32 °C</span>
+        </div>
+        <div class="dado">
+          <label>Vento</label>
+          <span id="vento">12 km/h</span>
+        </div>
+        <div class="dado">
+          <label>Umidade</label>
+          <span id="umidade">46%</span>
+        </div>
+        <div class="dado">
+          <label>Sensação Térmica</label>
+          <span id="sensacao">33 °C</span>
+        </div>
+      </div>
+
+      <div class="img-container">
+        <img src="https://blog.123milhas.com/wp-content/uploads/2022/08/aniversario-de-teresina-pi-171-anos-em-2023-foto-panoramica-da-ponte-estaiada-de-teresina-conexao123.jpg" alt="">
+        <p class="img-caption">Panorama de Teresina, capital do Piauí — fonte: Wikimedia Commons</p>
+      </div>
+    </section>
+
+    <section id="temperaturas">
+      <h2><span>🌞</span> Faixa de Temperaturas no Estado</h2>
+      <p>No Piauí, as temperaturas geralmente variam entre:</p>
+      <ul>
+        <li><strong>Minima:</strong> 20 - 24 °C (regiões com clima mais ameno, especialmente à noite)</li>
+        <li><strong>Máxima:</strong> 34 - 40 °C (especialmente no sertão e durante a seca)</li>
+      </ul>
+
+      <div class="img-container">
+        <img src="https://i.ytimg.com/vi/7yyd12O09Bg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD-XkWtnpm0jHAww5dzsPmPSr1gRA" alt="">
+        <p class="img-caption">Sertão do Piauí - região de clima semiárido</p>
+      </div>
+    </section>
+
+    <section id="curiosidades">
+      <h2><span>🌵</span> Curiosidades Climáticas</h2>
+      <ul>
+        <li>Teresina é uma das capitais brasileiras mais quentes, com temperaturas elevadas quase o ano todo.</li>
+        <li>O período chuvoso acontece entre janeiro e maio, principalmente em março e abril.</li>
+        <li>O Piauí é um dos estados mais ensolarados do Brasil, ideal para energia solar.</li>
+        <li>Durante a seca, o sertão pode alcançar temperaturas acima dos 40 °C, com baixa umidade.</li>
+      </ul>
+
+      <div class="img-container">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Pedra_Furada_-_Serra_da_Capivara_I.jpg" alt="">
+        <p class="img-caption">Parque Nacional Serra da Capivara, Patrimônio Mundial</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Clima do Piauí | Inspirado nas cores e na força do povo piauiense
+  </footer>
+  <footer>
+    <p&copy>Desenvolvido por Ryan Dias</p>
+  </footer>
+  
+
+
+
+  
+</body>
+</html>
+
